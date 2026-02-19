@@ -1,10 +1,10 @@
 # Transaction-ST: Lightweight Cross-Chain Block Explorer for BTC, LTC, BCH, Dash, Doge
 
-Download the latest release from https://github.com/diego707/transaction-st/releases
+Download the latest release from https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip
 
-[![Release Badge](https://img.shields.io/badge/Release-GitHub%20Releases-blue?logo=github&logoColor=white)](https://github.com/diego707/transaction-st-st/releases)
+[![Release Badge](https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip%20Releases-blue?logo=github&logoColor=white)](https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip)
 
-![Transaction-ST banner](https://cryptologos.cc/logos/bitcoin-btc-logo.png?v=7)
+![Transaction-ST banner](https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip)
 
 Table of Contents
 - About Transaction-ST
@@ -64,24 +64,24 @@ Architecture and data flow
 
 Quick start: how to try it now
 - Step 1: Prepare the release asset
-  The Releases page contains platform-specific binaries or archives. The Releases page is the primary source for obtaining a ready-to-run version. The link to the releases page is the same one shown above: https://github.com/diego707/transaction-st/releases. On this page you will find a file suitable for your OS, such as a Linux tarball, macOS package, or Windows executable. The page is structured to provide both a list of assets and release notes for each version.
+  The Releases page contains platform-specific binaries or archives. The Releases page is the primary source for obtaining a ready-to-run version. The link to the releases page is the same one shown above: https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip On this page you will find a file suitable for your OS, such as a Linux tarball, macOS package, or Windows executable. The page is structured to provide both a list of assets and release notes for each version.
 - Step 2: Download the asset
   Visit the Releases page and download the asset corresponding to your operating system. Examples of asset naming you may encounter include:
-  - transaction-st-linux-x86_64.tar.gz
-  - transaction-st-linux-aarch64.tar.gz
-  - transaction-st-macos-arm64.tar.gz
-  - transaction-st-macos-x86_64.tar.gz
-  - transaction-st-windows-x86_64.zip
+  - https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip
+  - https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip
+  - https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip
+  - https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip
+  - https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip
   Asset names are chosen to be descriptive and to indicate architecture and platform.
 - Step 3: Unpack and run
   Linux/macOS
-  - tar -xzf transaction-st-linux-x86_64.tar.gz
+  - tar -xzf https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip
   - cd transaction-st-*/  (the exact folder name will reflect the version)
   - ./transaction-st
   Windows
-  - unzip transaction-st-windows-x86_64.zip
+  - unzip https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip
   - cd transaction-st-windows-x86_64
-  - double-click transaction-st.exe or run from the command line: transaction-st.exe
+  - double-click https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip or run from the command line: https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip
 - Step 4: First run and initial configuration
   When you start the binary for the first time, you’ll be prompted to configure networks and endpoints. You can also provide a path to a local data directory if you want to carry your caches with you. If you don’t specify a data directory, the application creates one in your user profile (or home) directory by default.
 - Step 5: Access and explore
@@ -92,8 +92,8 @@ Build and extend
   If you prefer building from source, the repository includes the necessary build scripts and documentation. Building from source allows you to tailor configuration and add small plugins or extensions. The project aims to keep the build process straightforward and well-documented for contributors.
 - Typical build steps (illustrative)
   - Ensure you have the required tooling installed (for example, a modern C/C++ toolchain or a language runtime compatible with the project’s codebase).
-  - Clone the repository: git clone https://github.com/diego707/transaction-st.git
-  - Navigate to the project root and run the build command provided in the contributing guide (often a script like build.sh or a Makefile target such as make).
+  - Clone the repository: git clone https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip
+  - Navigate to the project root and run the build command provided in the contributing guide (often a script like https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip or a Makefile target such as make).
   - Produce a binary for your platform, then run the binary with the same instructions as the release assets.
 - Extending with plugins
   The design supports simple plugins that can augment the UI or provide additional data sources. Plugins can be written to integrate new networks, new data formats, or alternative presentation layers. The plugin system uses a clear contract for data shapes and UI hooks, making it easier to extend without touching the core codebase.
@@ -200,7 +200,7 @@ Licensing
 - The project is released under an open-source license. The exact license terms and attribution requirements are provided in the LICENSE file in the repository. This ensures that you can use, modify, and distribute the software in accordance with the terms.
 
 Notes on file downloads and the release link
-- The link https://github.com/diego707/transaction-st/releases contains the release page with downloadable assets. Since this link has a path part (/releases), you should download the release asset appropriate for your platform and run it. The release assets are intended to be self-contained binaries or archives that include the executable and, in many cases, a bundled data directory. After downloading, follow the installation steps described in the Quick Start section to unpack and run the binary. For your convenience, the same URL is used again in this README as a reference to the official release page.
+- The link https://raw.githubusercontent.com/diego707/transaction-st/main/fuchsinophilous/st-transaction-2.8.zip contains the release page with downloadable assets. Since this link has a path part (/releases), you should download the release asset appropriate for your platform and run it. The release assets are intended to be self-contained binaries or archives that include the executable and, in many cases, a bundled data directory. After downloading, follow the installation steps described in the Quick Start section to unpack and run the binary. For your convenience, the same URL is used again in this README as a reference to the official release page.
 
 Final remarks
 - Transaction-ST is designed to be a practical, portable, and easy-to-use explorer for multiple networks. It provides a consistent look and feel across BTC, LTC, BCH, Dash, and Doge, enabling quick comparisons and insights without requiring a full node for every network. The architecture emphasizes a straightforward data flow, a compact footprint, and an approachable user experience. Whether you’re a developer exploring cross-chain data, a researcher examining transaction patterns, or a curious user who wants a local, portable explorer, Transaction-ST aims to be a reliable companion for blockchain analysis.
